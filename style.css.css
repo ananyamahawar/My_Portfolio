@@ -593,7 +593,7 @@ nav li:last-child a:hover {
 .more-wrap{
     display:flex;
     justify-content:center;
-    margin-top:15px;
+    margin-top:20px;
 }
 .more-btn{
     height:50px;
@@ -602,7 +602,7 @@ nav li:last-child a:hover {
     align-items:center;
     border-radius:30px;
     background-color:white;
-    color:black;
+    color:#0E1B4D;
     text-decoration:none;
     font-family:var(--body);
     font-weight:600;
