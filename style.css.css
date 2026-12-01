@@ -609,7 +609,7 @@ nav li:last-child a:hover {
     transition:transform .3s var(--ease),background-color:.3s var(--ease);
 }
 .more-btn:hover{
-    background-color:#FFB627;
+    background-color:var(--marigold);
     transform:translateY (-2px);
 }
 .assignment-card {
