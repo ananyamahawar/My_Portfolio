@@ -593,7 +593,7 @@ nav li:last-child a:hover {
 .more-wrap{
     display:flex;
     justify-content:center;
-    margin-top:10px;
+    margin-top:15px;
 }
 .more-btn{
     height:50px;
@@ -601,15 +601,15 @@ nav li:last-child a:hover {
     display:inline-flex;
     align-items:center;
     border-radius:30px;
-    background-color:black;
-    color:var(--white);
+    background-color:white;
+    color:black;
     text-decoration:none;
     font-family:var(--body);
     font-weight:600;
     transition:transform .3s var(--ease),background-color:.3s var(--ease);
 }
 .more-btn:hover{
-    background-color:blue;
+    background-color:yellow;
     transform:translateY (-2px);
 }
 .assignment-card {
