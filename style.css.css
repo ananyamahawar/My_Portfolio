@@ -236,8 +236,6 @@ a {
     max-width: 420px;
     margin: 0 auto;
 }
-
-/* the arch shaped photo (used in hero and about) */
 .mirror {
     position: relative;
     z-index: 1;
@@ -260,8 +258,6 @@ a {
 .mirror:hover img {
     transform: scale(1.07);
 }
-
-/* dashed ring behind photo */
 .oval {
     position: absolute;
     z-index: 0;
@@ -274,8 +270,6 @@ a {
     opacity: 0.35;
     animation: spin 45s linear infinite;
 }
-
-/* yellow sun behind photo */
 .circle {
     position: absolute;
     z-index: 0;
@@ -286,8 +280,6 @@ a {
     border-radius: 50%;
     background: #FFB627;
 }
-
-/* floating HTML5 and CSS3 tags */
 .html,
 .css {
     position: absolute;
@@ -332,8 +324,6 @@ a {
 .about {
     padding: 0;
 }
-
-/* moving skills strip */
 .about marquee {
     display: block;
     background: #0E1B4D;
@@ -343,8 +333,6 @@ a {
     font-weight: 700;
     font-size: 1.6rem;
 }
-
-/* the empty spans become little yellow stars */
 .about marquee span::before {
     content: "✦";
     color: #FFB627;
@@ -373,8 +361,6 @@ a {
     max-width: 60ch;
     margin-bottom: 16px;
 }
-
-/* college note */
 .bold {
     display: flex;
     gap: 16px;
@@ -403,8 +389,6 @@ a {
 .bold p {
     color: #4A5578;
 }
-
-/* learning path with a line and dots */
 .learning h3 {
     margin-bottom: 14px;
 }
@@ -453,9 +437,6 @@ a {
     color: #4A5578;
     font-weight: 500;
 }
-
-
-/* ---------- headings for about, skills, assignments ---------- */
 .box-right h1,
 .skills h1,
 .assignments h2 {
@@ -466,9 +447,6 @@ a {
     letter-spacing: -0.02em;
     margin-bottom: 16px;
 }
-
-
-/* ---------- skills (dark section) ---------- */
 .skills {
     background: #0E1B4D;
     color: white;
@@ -585,8 +563,6 @@ a {
     min-width: 3ch;
     text-align: right;
 }
-
-
 /* ---------- assignments ---------- */
 .assignments {
     padding: 90px 8%;
@@ -632,8 +608,6 @@ a {
     transform: translateY(-8px);
     box-shadow: 0 30px 50px -28px rgba(14, 27, 77, 0.5);
 }
-
-/* colored top part with dots */
 .assignment-top {
     position: relative;
     height: 128px;
@@ -723,8 +697,6 @@ a {
     display: grid;
     place-items: center;
 }
-
-
 /* ---------- contact ---------- */
 .contact {
     padding: 0 8% 90px;
