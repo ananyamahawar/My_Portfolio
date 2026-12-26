@@ -451,6 +451,7 @@ a {
     background: #0E1B4D;
     color: white;
     padding: 90px 8%;
+    height:100vh;
 }
 
 .skills > p,
